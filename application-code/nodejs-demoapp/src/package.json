@@ -29,7 +29,7 @@
     "ejs": "^6.0.1",
     "express": "~4.22.3",
     "express-session": "^1.19.0",
-    "mongodb": "^4.17.2",
+    "mongodb": "^7.9.0",
     "morgan": "~1.12.1"
   },
   "devDependencies": {
